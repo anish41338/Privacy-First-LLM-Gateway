@@ -1,0 +1,17 @@
+[project]
+name = "privacy-first-llm-gateway"
+version = "0.1.0"
+description = "Intelligent proxy for PII detection and redaction in LLM API calls"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]

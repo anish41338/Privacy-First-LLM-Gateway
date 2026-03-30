@@ -1,0 +1,42 @@
+name: default
+description: "Default PII redaction policy — redact all detected PII types"
+
+detection:
+  strategies:
+    - regex
+    - spacy_ner
+    - presidio
+    - transformer
+  ensemble_method: weighted_vote
+  confidence_threshold: 0.7
+
+redaction:
+  pii_types:
+    email: redact
+    phone: redact
+    ssn: redact
+    credit_card: redact
+    ip_address: mask
+    person_name: redact
+    organization: allow
+    location: allow
+    date_of_birth: redact
+    passport: redact
+    drivers_license: redact
+    bank_account: redact
+    medical_record: redact
+    url: allow
+    username: redact
+
+allowed_providers:
+  - openai
+  - anthropic
+
+rate_limit_rpm: 60
+
+audit:
+  enabled: true
+  retention_days: 90
+  log_confidence_scores: true
+  log_detection_times: true
+  log_pii_values: false

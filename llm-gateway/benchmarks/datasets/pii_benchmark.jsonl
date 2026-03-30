@@ -1,0 +1,7 @@
+{"text": "Contact john.doe@example.com for the report.", "entities": [{"type": "email", "start": 8, "end": 28, "text": "john.doe@example.com"}]}
+{"text": "My SSN is 234-56-7890 and I live in New York.", "entities": [{"type": "ssn", "start": 10, "end": 21, "text": "234-56-7890"}, {"type": "location", "start": 36, "end": 44, "text": "New York"}]}
+{"text": "Call Dr. Sarah Johnson at (555) 867-5309.", "entities": [{"type": "person_name", "start": 8, "end": 21, "text": "Sarah Johnson"}, {"type": "phone", "start": 25, "end": 39, "text": "(555) 867-5309"}]}
+{"text": "Patient record for James Wilson, DOB 03/15/1985, card 4111-1111-1111-1111.", "entities": [{"type": "person_name", "start": 19, "end": 31, "text": "James Wilson"}, {"type": "date_of_birth", "start": 37, "end": 47, "text": "03/15/1985"}, {"type": "credit_card", "start": 54, "end": 73, "text": "4111-1111-1111-1111"}]}
+{"text": "Server 192.168.1.50 responded with user data for admin@internal.corp.", "entities": [{"type": "ip_address", "start": 7, "end": 19, "text": "192.168.1.50"}, {"type": "email", "start": 49, "end": 69, "text": "admin@internal.corp"}]}
+{"text": "The quarterly earnings report shows strong growth.", "entities": []}
+{"text": "Please forward this to Maria Garcia at maria.garcia@company.io or +1-202-555-0147.", "entities": [{"type": "person_name", "start": 27, "end": 39, "text": "Maria Garcia"}, {"type": "email", "start": 43, "end": 66, "text": "maria.garcia@company.io"}, {"type": "phone", "start": 70, "end": 84, "text": "+1-202-555-0147"}]}
